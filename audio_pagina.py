@@ -3,7 +3,7 @@ Uso: python audio_pagina.py [AAAA-MM-DD]
 """
 import asyncio, sys, datetime as dt, html
 from pathlib import Path
-import edge_tts
+
 
 VOZ = "pt-BR-FranciscaNeural"
 ORDEM = [("ouro", "Ouro"), ("prata", "Prata"), ("bitcoin", "Bitcoin"),
@@ -12,6 +12,7 @@ RAIZ = Path(__file__).parent
 
 
 async def gerar(txt: Path):
+    import edge_tts
     mp3 = txt.with_suffix(".mp3")
     if mp3.exists() and mp3.stat().st_mtime >= txt.stat().st_mtime:
         return
@@ -21,9 +22,12 @@ async def gerar(txt: Path):
 def pagina(dia: str, pasta: Path):
     botoes = []
     for chave, nome in ORDEM:
-        mp3 = pasta / f"{chave}.mp3"
+        mp3, txt = pasta / f"{chave}.mp3", pasta / f"{chave}.txt"
         if mp3.exists():
             botoes.append(f'<section><h2>{nome}</h2><audio controls preload="none" src="{dia}/{chave}.mp3"></audio></section>')
+        elif txt.exists():  # sem MP3: o aparelho lê o texto em voz alta
+            t = html.escape(txt.read_text(encoding="utf-8"))
+            botoes.append(f'<section><h2>{nome}</h2><button onclick="falar(this)">▶ Ouvir</button><pre hidden>{t}</pre></section>')
         else:
             botoes.append(f'<section class="off"><h2>{nome}</h2><p>ainda não gerado</p></section>')
     doc = f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
@@ -35,10 +39,12 @@ main{{max-width:560px;margin:auto;padding:24px 16px}}
 h1{{font-size:22px;margin:0 0 4px}} .dia{{color:#8b949e;margin:0 0 20px}}
 section{{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:14px 16px;margin:0 0 12px}}
 h2{{font-size:19px;margin:0 0 8px}} audio{{width:100%}} .off{{opacity:.5}}
+button{{font:inherit;padding:10px 18px;border-radius:8px;border:0;background:#238636;color:#fff}}
 footer{{color:#8b949e;font-size:14px;margin-top:20px}}
 </style></head><body><main>
 <h1>Gilson, resumo técnico do dia</h1><p class="dia">{html.escape(dia)}</p>
 {''.join(botoes)}
+<script>function falar(b){{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(b.nextElementSibling.textContent);u.lang="pt-BR";u.rate=.95;speechSynthesis.speak(u)}}</script>
 <footer>Estudo, não recomendação de compra ou venda.</footer>
 </main></body></html>"""
     (RAIZ / "index.html").write_text(doc, encoding="utf-8")
@@ -48,6 +54,9 @@ if __name__ == "__main__":
     dia = sys.argv[1] if len(sys.argv) > 1 else dt.date.today().isoformat()
     pasta = RAIZ / dia
     for txt in sorted(pasta.glob("*.txt")):  # um por vez
-        asyncio.run(gerar(txt))
+        try:
+            asyncio.run(gerar(txt))
+        except Exception as e:  # sem internet para a voz: a página lê o texto
+            print("sem mp3:", txt.name, e)
     pagina(dia, pasta)
     print("ok", RAIZ / "index.html")
