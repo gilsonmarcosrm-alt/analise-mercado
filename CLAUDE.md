@@ -15,7 +15,10 @@ Todo dia: um áudio por ativo (ouro, prata, bitcoin, dólar, iene, real) que com
 - Voz: `pt-BR-FranciscaNeural` (mesma da Cortana).
 - Nada de ordem em conta real. Só estudo.
 
+## Como roda
+- Tarefa agendada no app Claude do PC: "analise-diaria-mercado", 07:00 seg-sex, Sonnet 5.5. Nuvem desistida em 10/12 (claude.ai não conectou o GitHub).
+
 ## Pendente (decisão do Gilson)
-- Onde roda todo dia: nuvem (não pesa o PC, funciona desligado) ou PC de casa.
+
 - Link único para celular, notebook e PC do trabalho (depende da escolha acima).
 - Áudio no Telegram de manhã (opcional).
