@@ -1,0 +1,290 @@
+{
+ "ouro": {
+  "1h": {
+   "sinal": "venda forte",
+   "preco": 3675.1001,
+   "media20": 3676.0249,
+   "media50": 3686.2919,
+   "rsi": 47.5,
+   "esticado": "não"
+  },
+  "5h": {
+   "sinal": "venda forte",
+   "preco": 3675.1001,
+   "media20": 3696.76,
+   "media50": 3714.967,
+   "rsi": 43.6,
+   "esticado": "não"
+  },
+  "diario": {
+   "sinal": "venda forte",
+   "preco": 3675.1001,
+   "media20": 3740.8492,
+   "media50": 3874.3382,
+   "rsi": 43.3,
+   "esticado": "não"
+  },
+  "semanal": {
+   "sinal": "venda forte",
+   "preco": 3675.1001,
+   "media20": 4007.0266,
+   "media50": 4131.8642,
+   "rsi": 37.4,
+   "esticado": "não"
+  },
+  "mensal": {
+   "sinal": "neutro",
+   "preco": 3675.1001,
+   "media20": 3907.6249,
+   "media50": 3248.0338,
+   "rsi": 48.8,
+   "esticado": "não"
+  },
+  "niveis": {
+   "maxima_20d": 3801.8,
+   "minima_20d": 3515.3999,
+   "media200_diaria": 4311.527,
+   "variacao_dia_pct": -1.59
+  }
+ },
+ "prata": {
+  "1h": {
+   "sinal": "compra",
+   "preco": 43.105,
+   "media20": 42.9544,
+   "media50": 42.9882,
+   "rsi": 53.9,
+   "esticado": "não"
+  },
+  "5h": {
+   "sinal": "venda",
+   "preco": 43.105,
+   "media20": 43.0967,
+   "media50": 43.6145,
+   "rsi": 48.8,
+   "esticado": "não"
+  },
+  "diario": {
+   "sinal": "venda forte",
+   "preco": 43.105,
+   "media20": 44.2656,
+   "media50": 48.6359,
+   "rsi": 43.1,
+   "esticado": "não"
+  },
+  "semanal": {
+   "sinal": "venda forte",
+   "preco": 43.105,
+   "media20": 53.3305,
+   "media50": 58.2067,
+   "rsi": 33.8,
+   "esticado": "não"
+  },
+  "mensal": {
+   "sinal": "venda",
+   "preco": 43.105,
+   "media20": 53.7962,
+   "media50": 43.3215,
+   "rsi": 44.6,
+   "esticado": "não"
+  },
+  "niveis": {
+   "maxima_20d": 45.926,
+   "minima_20d": 40.052,
+   "media200_diaria": 63.7913,
+   "variacao_dia_pct": -0.5
+  }
+ },
+ "bitcoin": {
+  "1h": {
+   "sinal": "compra forte",
+   "preco": 45770.4219,
+   "media20": 45266.6647,
+   "media50": 45106.4501,
+   "rsi": 59.2,
+   "esticado": "não"
+  },
+  "5h": {
+   "sinal": "neutro",
+   "preco": 45770.4219,
+   "media20": 45324.0158,
+   "media50": 46699.1813,
+   "rsi": 51.3,
+   "esticado": "não"
+  },
+  "diario": {
+   "sinal": "venda forte",
+   "preco": 45757.2617,
+   "media20": 49520.504,
+   "media50": 58301.3149,
+   "rsi": 33.5,
+   "esticado": "não"
+  },
+  "semanal": {
+   "sinal": "venda forte",
+   "preco": 45757.2617,
+   "media20": 65998.8885,
+   "media50": 73147.6138,
+   "rsi": 27.0,
+   "esticado": "para baixo"
+  },
+  "mensal": {
+   "sinal": "venda",
+   "preco": 45757.2617,
+   "media20": 73831.0232,
+   "media50": 66276.3674,
+   "rsi": 37.9,
+   "esticado": "não"
+  },
+  "niveis": {
+   "maxima_20d": 59959.4844,
+   "minima_20d": 43018.3359,
+   "media200_diaria": 68996.5639,
+   "variacao_dia_pct": 2.2
+  }
+ },
+ "iene": {
+  "1h": {
+   "sinal": "compra",
+   "preco": 161.779,
+   "media20": 161.5795,
+   "media50": 161.6189,
+   "rsi": 58.9,
+   "esticado": "não"
+  },
+  "5h": {
+   "sinal": "compra forte",
+   "preco": 161.779,
+   "media20": 161.6613,
+   "media50": 161.3547,
+   "rsi": 53.4,
+   "esticado": "não"
+  },
+  "diario": {
+   "sinal": "compra forte",
+   "preco": 161.779,
+   "media20": 160.748,
+   "media50": 159.6875,
+   "rsi": 66.3,
+   "esticado": "não"
+  },
+  "semanal": {
+   "sinal": "compra forte",
+   "preco": 161.779,
+   "media20": 159.2849,
+   "media50": 157.9016,
+   "rsi": 60.0,
+   "esticado": "não"
+  },
+  "mensal": {
+   "sinal": "compra forte",
+   "preco": 161.779,
+   "media20": 156.3943,
+   "media50": 148.4279,
+   "rsi": 61.3,
+   "esticado": "não"
+  },
+  "niveis": {
+   "maxima_20d": 162.144,
+   "minima_20d": 158.931,
+   "media200_diaria": 159.263,
+   "variacao_dia_pct": -0.23
+  }
+ },
+ "real": {
+  "1h": {
+   "sinal": "venda forte",
+   "preco": 5.6522,
+   "media20": 5.6721,
+   "media50": 5.7003,
+   "rsi": 36.4,
+   "esticado": "não"
+  },
+  "5h": {
+   "sinal": "venda forte",
+   "preco": 5.6522,
+   "media20": 5.7109,
+   "media50": 5.7168,
+   "rsi": 32.5,
+   "esticado": "não"
+  },
+  "diario": {
+   "sinal": "neutro",
+   "preco": 5.6522,
+   "media20": 5.6962,
+   "media50": 5.558,
+   "rsi": 48.9,
+   "esticado": "não"
+  },
+  "semanal": {
+   "sinal": "compra forte",
+   "preco": 5.6522,
+   "media20": 5.4231,
+   "media50": 5.3227,
+   "rsi": 60.3,
+   "esticado": "não"
+  },
+  "mensal": {
+   "sinal": "compra forte",
+   "preco": 5.6522,
+   "media20": 5.3496,
+   "media50": 5.2774,
+   "rsi": 59.4,
+   "esticado": "não"
+  },
+  "niveis": {
+   "maxima_20d": 5.948,
+   "minima_20d": 5.5576,
+   "media200_diaria": 5.2109,
+   "variacao_dia_pct": -1.88
+  }
+ },
+ "dolar": {
+  "1h": {
+   "sinal": "compra forte",
+   "preco": 106.441,
+   "media20": 106.2415,
+   "media50": 106.1942,
+   "rsi": 64.7,
+   "esticado": "não"
+  },
+  "5h": {
+   "sinal": "compra forte",
+   "preco": 106.441,
+   "media20": 106.099,
+   "media50": 105.6291,
+   "rsi": 64.7,
+   "esticado": "não"
+  },
+  "diario": {
+   "sinal": "compra forte",
+   "preco": 106.441,
+   "media20": 105.0521,
+   "media50": 103.693,
+   "rsi": 69.3,
+   "esticado": "não"
+  },
+  "semanal": {
+   "sinal": "compra forte",
+   "preco": 106.441,
+   "media20": 102.6334,
+   "media50": 101.1555,
+   "rsi": 78.7,
+   "esticado": "para cima"
+  },
+  "mensal": {
+   "sinal": "compra forte",
+   "preco": 106.441,
+   "media20": 101.3018,
+   "media50": 101.2113,
+   "rsi": 62.2,
+   "esticado": "não"
+  },
+  "niveis": {
+   "maxima_20d": 106.62,
+   "minima_20d": 103.67,
+   "media200_diaria": 100.7035,
+   "variacao_dia_pct": 0.37
+  }
+ }
+}
