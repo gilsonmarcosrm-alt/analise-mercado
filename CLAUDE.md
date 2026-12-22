@@ -22,3 +22,9 @@ Todo dia: um áudio por ativo (ouro, prata, bitcoin, dólar, iene, real) que com
 
 - Link único para celular, notebook e PC do trabalho (depende da escolha acima).
 - Áudio no Telegram de manhã (opcional).
+
+## 21/12/2026 (Gilson): abertura e fechamento
+- Dois relatórios por dia útil, só ouro, prata e bitcoin por enquanto: ABERTURA 07:00 (tarefa analise-diaria-mercado, <ativo>.txt) e FECHAMENTO 18:00 (tarefa analise-fechamento-mercado, <ativo>_fechamento.txt, confere o palpite da abertura).
+- Sem falar o nome do Gilson; voz Francisca mais lenta (-15%). Leitura de tendência, fluxo, acumulação e distribuição.
+- A página (index.html) mostra Abertura e Fechamento por ativo; é aberta pelo botão 'Resumo do dia' do painel do PC e do app do celular.
+- Restauração: *_antes_fechamento_20261221.*
