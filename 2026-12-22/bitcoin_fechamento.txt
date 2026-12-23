@@ -1,0 +1,23 @@
+Relatório de fechamento. Bitcoin. Mercado fechado. Vamos analisar o que aconteceu.
+
+Um aviso: o bitcoin não fecha, ele negocia o dia inteiro. Aqui uso o preço de pouco depois das sete da noite, horário de Brasília.
+
+Como o dia andou: o bitcoin começou perto de quarenta e cinco mil dólares, às nove da noite de segunda-feira. A mínima foi perto de quarenta e quatro mil e seiscentos, às três da madrugada. Passou quase o dia todo parado, perto de quarenta e cinco mil. No fim da tarde, disparou. A máxima foi perto de quarenta e oito mil e quinhentos. O último preço ficou perto de quarenta e oito mil e trezentos, alta de cerca de sete por cento.
+
+O que fez subir: a alta começou depois das cinco da tarde. Segundo o site CoinDesk, ela veio após a empresa de inteligência artificial Anthropic publicar notas de estudo do Claude, que é o modelo dela. As notas falam de uma proposta para proteger o bitcoin contra computadores quânticos. Só achei essa explicação em uma fonte, então trate como provável, não como certeza. Também houve gente que apostava na queda e foi obrigada a recomprar. Isso costuma acelerar a subida.
+
+Notícias da agenda: ao meio-dia, horário de Brasília, saiu a confiança do consumidor americano. O resultado foi noventa e dois vírgula dois. O previsto era perto de cento e dois. Veio bem pior. O movimento forte do bitcoin só veio cinco horas depois, então não foi essa notícia que puxou o preço.
+
+Leitura do gráfico: o bitcoin vinha de tendência de baixa no diário e no semanal. Hoje os gráficos de uma hora e de cinco horas viraram para alta. O diário melhorou para neutro. O semanal continua em baixa forte. Um dia bom ainda não muda a tendência maior.
+
+Acumulação: a faixa entre quarenta e quatro mil e seiscentos e quarenta e cinco mil e quinhentos parece ter sido de compra. O preço ficou parado ali quase o dia todo e saiu para cima.
+
+Distribuição: ainda não há sinal claro. A faixa para observar é perto de quarenta e oito mil e quinhentos, onde a alta parou por enquanto.
+
+Quem dominou o fluxo: houve equilíbrio até o fim da tarde. Depois, os compradores dominaram com força.
+
+Conferência do palpite: na abertura, o palpite era de lado, com viés de leve alta. Aconteceu em parte. O lado estava certo, e o preço passou de quarenta e cinco mil e setecentos, que era a confirmação. Mas o tamanho estava errado: a alta foi muito maior que o previsto, e o motivo não estava na agenda.
+
+O que fica para amanhã: no curto prazo, o preço está esticado para cima, então pode haver um recuo. Apoio perto de quarenta e sete mil, e depois quarenta e cinco mil e setecentos. Resistência perto de quarenta e oito mil e quinhentos. Se perder quarenta e cinco mil e setecentos, a alta de hoje perde o valor. Amanhã, quarta-feira, às dez e meia da manhã, horário de Brasília, sai a inflação PCE americana, junto com o PIB. Inflação acima do esperado pode pesar no bitcoin.
+
+Isto é estudo, não recomendação de compra ou venda.
